@@ -1,0 +1,14 @@
+torch
+torchvision
+numpy
+einops
+safetensors
+tqdm
+pillow
+huggingface_hub
+triton; platform_system!="Windows"
+triton-windows; platform_system=="Windows"
+sageattention
+psutil
+opencv-python>=4.8.1.78
+gradio
